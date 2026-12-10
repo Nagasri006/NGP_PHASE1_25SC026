@@ -1,0 +1,120 @@
+1)  import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner obj=new Scanner(System.in);
+		int a=obj.nextInt();
+		System.out.print(a%10);
+	}
+
+}
+2)  import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner obj=new Scanner(System.in);
+		float a=obj.nextFloat();
+		System.out.print(a%10);
+	}
+
+}
+3)  import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner obj=new Scanner(System.in);
+		char ch=obj.next().charAt(0);
+		System.out.print(ch);
+	}
+}
+
+4)   import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner obj=new Scanner(System.in);
+		int a=obj.nextInt();
+		if(a==0) {
+			System.out.print("Equals");
+		}
+		else {
+			System.out.print("Not Equals");
+		}
+
+	}
+}
+
+5)  import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner obj=new Scanner(System.in);
+		int a=obj.nextInt();
+		int b=obj.nextInt();
+		if(a>b){
+		    System.out.print(a+" is greater");
+		}
+		else{
+		    System.out.print(b+" is greater");
+		}    
+		}
+}
+
+6)   import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner obj=new Scanner(System.in);
+		int a=obj.nextInt();
+		if(a>0){
+		    System.out.print("positive");
+		}
+		else if(a<0){
+		    System.out.print("Negative");
+		}
+		else{
+		    System.out.print("Zero");
+		}
+		     
+		}
+}
+
+7)   import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner obj=new Scanner(System.in);
+		int a=obj.nextInt();
+		if(a%3==0)
+		System.out.print("DIVISIABLE BY 3");
+		else{
+		    System.out.print("NOT DIVISIABLE BY 3 AND REMAINDER IS " +a%3);
+		}
+		
+		     
+		}
+}
+
+8)  import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner obj=new Scanner(System.in);
+		int a=obj.nextInt();
+		if(a%3==0)
+			System.out.print("HI");
+		if(a%5==0) {
+			System.out.print("HELLO");
+		
+		}
+
+
+	}
+}
+
+9)  import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner obj=new Scanner(System.in);
+        int yr=obj.nextInt();
+        if(yr%400==0)
+        System.out.print("Leap Year");
+        else if(yr%4==0 && yr%100!=0)
+        System.out.print("Leap year");
+        else
+        System.out.print("Not a leap year");
+    }
+}
+
