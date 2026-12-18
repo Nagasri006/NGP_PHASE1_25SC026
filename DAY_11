@@ -1,0 +1,163 @@
+1.DIFFERENT NUMBER OF PARAMETERS(METHOD OVERLOADING)
+import java.util.*;
+class Main
+{
+    void add(int a,int b){
+        System.out.println(a+b);
+    }
+    void add(int a,int b,int c){
+        System.out.println(a+b+c);
+        
+    }
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int a=sc.nextInt();
+		int b=sc.nextInt();
+		int c=sc.nextInt();
+		Main m=new Main();
+		m.add(a,b);
+		m.add(a,b,c);
+	}
+}
+2.DIFFERENT TYPES OF PARAMETER
+import java.util.*;
+class Main
+{
+    void display(int a,float b){
+        System.out.println(a+" "+b);
+    }
+    void display(double c,char d){
+        System.out.println(c+" "+d);
+        
+    }
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int a=sc.nextInt();
+		float b=sc.nextFloat();
+		double c=sc.nextDouble();
+		char d=sc.nextLine().charAt(0);
+		Main m=new Main();
+		m.display(a,b);
+		m.display(c,d);
+	}
+}
+3.DIFFERENT ORDER OF PARAMETER
+import java.util.*;
+class Main
+{
+    void display(int a,char b){
+        System.out.println(a+" "+b);
+    }
+    void display(char a,int b){
+        System.out.println(a+" "+b);
+        
+    }
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int a=sc.nextInt();
+		char b=sc.next().charAt(0);
+		Main m=new Main();
+		m.display(a,b);
+		m.display(b,a);
+	}
+}
+4.PRINTING STUDENT MARKS
+import java.util.*;
+class Student{
+    String name;
+    int regno;
+    Student(String n,int r)
+    {
+        this.name=n;
+        this.regno=r;
+    }
+   int calculateTotal(int m1, int m2)
+    {
+        return m1+m2;
+    }
+    int calculateTotal(int m1, int m2, int m3)
+    {
+        return m1+m2+m3;
+    }
+    int calculateTotal(int m1, int m2, int m3, int m4)
+    {
+        return m1+m2+m3;
+    }
+    void display(int total)
+    {
+        System.out.println(" -----student details-------");
+        System.out.println("Student Name: "+name);
+ System.out.println("Enter  Student Register Name: "+regno);
+        System.out.println("Total Marks : "+total);
+        
+    }
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+System.out.println("Enter Student Name:");
+        String name =obj.nextLine();
+System.out.println("Enter  Student Register Name:");  
+        int rno=obj.nextInt();
+        Student s=new Student(name,rno);
+System.out.println("Enter no of subjects");
+int n=obj.nextInt();
+int total=0;
+int m1,m2,m3,m4;
+switch(n)
+{
+    case 2:
+        System.out.print("Enter Mark 1 :");
+         m1=obj.nextInt();
+        System.out.print("Enter Mark 2 :");
+         m2=obj.nextInt();
+        total=s.calculateTotal(m1,m2);
+        break;
+    case 3:
+        System.out.print("Enter Mark 1 :");
+         m1=obj.nextInt();
+        System.out.print("Enter Mark 2 :");
+         m2=obj.nextInt();
+        System.out.print("Enter Mark 3 :");
+         m3=obj.nextInt();
+        total=s.calculateTotal(m1,m2,m3);
+        break;
+        case 4:
+        System.out.print("Enter Mark 1 :");
+         m1=obj.nextInt();
+        System.out.print("Enter Mark 2 :");
+         m2=obj.nextInt();
+        System.out.print("Enter Mark 3 :");
+         m3=obj.nextInt();
+        System.out.print("Enter Mark 4 :");
+         m4=obj.nextInt();
+        total=s.calculateTotal(m1,m2,m3,m4);
+        break;
+        default:
+        System.out.print("Invalid Input");        
+}
+5.METHOD OVER RIDING
+display(total);
+    }
+}
+5.class payment{
+    void pay(){
+        System.out.println("Payment should be processed by bank");
+    }
+}
+class Gpay extends payment{
+    void pay(){
+        System.out.println("Pin is required");
+    }
+}
+class Creditcard extends payment{
+    void pay(){
+        System.out.println("card is required");
+    }
+}
+class Main{
+  public static void main(String args[]){
+     payment m=new Gpay();
+     m.pay();
+     payment n=new Creditcard();
+     n.pay();
+  }     
+}
