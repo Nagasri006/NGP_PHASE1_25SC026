@@ -1,0 +1,174 @@
+1.SINGLE INHERITANCE
+class Grandfather{
+    void gen1(){
+        System.out.println("Silver");
+    }
+}
+class Father extends Grandfather{
+    void gen2(){
+        System.out.println("Gold");
+    }
+}
+class Main{
+    public static void main(String args[]){
+        Father f=new Father();
+        Grandfather g=new Grandfather();
+        g.gen1();
+        f.gen2();
+        f.gen1();
+    }
+}
+2.MULTILEVEL INHERITANCE
+class grandfather{
+    void gen1(){
+        System.out.println("silver");
+    }
+}
+class father extends grandfather{
+    void gen2(){
+        System.out.println("gold");
+    }
+}
+class son extends father{
+    void gen3(){
+        System.out.println("Diamond");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        System.out.println("------multilevel inheritance-----");
+        System.out.println("Son Properties:");
+        son s =new son();
+        s.gen1();
+        s.gen2();
+        s.gen3();
+        System.out.println("father properties");
+        father f = new father();
+        f.gen1();
+        f.gen2();
+        System.out.println("grandfather properties");
+        grandfather g = new grandfather();
+        g.gen1(); 
+    }
+}
+3.HYBRID INHERITANCE
+class Grandfather{
+    void genX(){
+        System.out.println("Silver");
+    }
+}
+class Father extends Grandfather{
+    void genM(){
+        System.out.println("Gold");
+    }
+}
+class Son extends Father{
+    void genZ(){
+        System.out.println("Diamond");
+    }
+}
+class Mother extends Father{
+    void genB(){
+        System.out.println("Cash");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+    System.out.println("---Hybrid Inheritance---");
+    System.out.println("Grandfather properties");
+    Grandfather g = new Grandfather();
+    g.genX();
+    System.out.println("Father properties");
+    Father f = new Father();
+    f.genX();
+    f.genM();
+    System.out.println("Mother properties");
+    Mother m = new Mother();
+    m.genM();
+    m.genB();
+    System.out.println("Son properties");
+    Son s = new Son();
+    s.genX();
+    s.genM();
+    s.genZ();
+    }
+}
+4. HEIRARCHICAL INHERITANCE.
+class father{
+    void fa(){
+        System.out.println("i am father of kanishka and tanishq");
+    }
+}
+class daughter extends father{
+    void da(){
+        System.out.println("i am kanishka ");
+    }
+}
+class son extends father{
+    void so(){
+        System.out.println("i am tanishq");
+    }
+}
+public class Main
+{
+public static void main(String[] args) {
+   son s = new son();
+   s.fa();
+   s.so();
+   daughter d = new daughter();
+   d.fa();
+   d.da();
+}
+}
+5.
+class BankAccount
+{
+    private String accountHolder;
+    private double balance;
+    BankAccount(String name,double balance)
+    {
+        this.accountHolder=name;
+        if(balance>=0)
+        this.balance=balance;
+    }
+    public String getAccountHolder()
+    {
+        return accountHolder;
+    }
+    public double getBalance()
+    {
+        return balance;
+    }
+    public void deposit (double amount)
+    {
+        if(amount>0)
+        {
+            balance=balance+amount;
+            System.out.println("Amount deposited");
+        }
+        else 
+        System.out.println("Invalid deposit amount");
+    }
+    public void withdraw(double amount )
+    {
+        if(amount>0 && amount <=balance)
+        {
+            balance =balance -amount;
+            System.out.println("Withdraw successful");
+        }
+        else 
+        System.out.print("insufficient balance or Invalid amount");
+    }
+}
+class Main 
+{
+    public static void main (String[] args) {
+        BankAccount obj=new BankAccount("xyz",5000);
+        System.out.println(obj.getAccountHolder());
+        System.out.println(obj.getBalance());
+        obj.deposit(2000);
+        System.out.println("Balance after deposit"+obj.getBalance());
+        obj.withdraw(1500);
+        System.out.println("Balance after withdraw "+obj.getBalance());
+    }
+}
