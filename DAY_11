@@ -134,11 +134,14 @@ switch(n)
         default:
         System.out.print("Invalid Input");        
 }
-5.METHOD OVER RIDING
+
 display(total);
     }
 }
-5.class payment{
+
+
+5.METHOD OVER RIDING
+class payment{
     void pay(){
         System.out.println("Payment should be processed by bank");
     }
