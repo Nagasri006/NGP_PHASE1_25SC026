@@ -1,0 +1,134 @@
+1.
+import java.util.*;
+class Main {
+        int rollno;
+        String name;
+        Main(int r,String n){
+            this.rollno=r;
+            this.name=n;
+            System.out.println("Roll no:"+rollno+" "+"Name :"+name);
+        }
+        public static void main(String args[]){
+            Scanner sc=new Scanner(System.in);
+            int r=sc.nextInt();
+            String n=sc.nextLine();
+            Main obj=new Main(r,n);
+        }
+}
+2.
+import java.util.*;
+public class Main{
+    int rollno;
+    String name;
+    Main(int r, String n){
+        this.rollno = r;
+        this.name = n;
+    }
+    Main(Main obj1){
+        obj1.rollno = 03;
+        obj1.name = "Angel";
+    }
+    void display(){
+        System.out.println(rollno+" "+name);
+    }
+    public static void main (String[] args) {
+        Scanner obj = new Scanner(System.in);
+        int r = obj.nextInt();
+        String n = obj.nextLine();
+        Main obj1 = new Main(r,n);
+        Main obj2 = new Main(obj1);
+        obj1.display();
+    }
+}
+3.CALCULATE THE AREA OF A RECTANGLE USING CONSTRUCTOR :
+import java.util.*;
+public class Main{
+    float length;
+    float breadth;
+    Main(float l,float b){
+        this.length = l;
+        this.breadth = b;
+    }
+    void display(){
+        System.out.println("Area : "+(length*breadth));
+    }
+    public static void main (String[] args) {
+        Scanner obj = new Scanner(System.in);
+        float l = obj.nextFloat();
+        float b = obj.nextFloat();
+        Main obj1 = new Main(l,b);
+        obj1.display();
+    }
+}
+4.
+import java.util.*;
+public class Main{
+    float p;
+    float r;
+    float t;
+    Main(float a,float b,float c){
+        this.p = a;
+        this.r = b;
+        this.t = c;
+    }
+    void display(){
+        System.out.println("Simple Interest : "+(prt)/100);
+    }
+
+
+    public static void main(String[] args) {
+        Scanner obj = new Scanner(System.in);
+        float p = obj.nextFloat();
+        float r = obj.nextFloat();
+        float t = obj.nextFloat();
+
+
+        Main obj1 = new Main(p,r,t);
+        obj1.display();
+    }
+}
+5.
+import java.util.*;
+public class Main{
+    void ps(){
+        Scanner obj = new Scanner(System.in);
+        int n=obj.nextInt();
+        int x=0;
+        for(int i=0;i<n/2;i++){
+            if(i*i==n){
+                x=1;
+                System.out.print("Perfect Square");
+                break;
+            }
+        }
+        if(x==0)
+        System.out.print("Not a Perefect Square");
+    }
+    public static void main (String[] args) {
+        Main obj1 = new Main();
+        obj1.ps();
+    }
+}
+6.
+PERFECT CUBE NUMBER :
+import java.util.*;
+public class Main{
+    void ps(int n){
+        int x=0;
+        for(int i=0;i<n/2;i++){
+            if(iii==n){
+                x=1;
+                System.out.print("Perfect Cube");
+                break;
+            }
+        }
+        if(x==0)
+        System.out.print("Not a Perefect Cube");
+    }
+    public static void main (String[] args) {
+        Scanner obj = new Scanner(System.in);
+        int n=obj.nextInt();
+        Main obj1 = new Main();
+        obj1.ps(n);
+    }
+}
