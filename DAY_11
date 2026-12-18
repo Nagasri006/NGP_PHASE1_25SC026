@@ -164,3 +164,74 @@ class Main{
      n.pay();
   }     
 }
+
+6) Shape Area Calculation(Method Overriding):
+import java.util.Scanner;
+class Shape{
+    final float pie = 3.14f;
+    Shape(){
+    }
+     void calculateArea(){
+     System.out.println("Shapes are Circle , Triangle and Rectangle !");
+    }
+}
+class Circle extends Shape{
+    int r;
+    Circle(int r){
+        this.r=r;
+    }
+    void calculateArea(){
+        System.out.println("Area of circle is :"+(pierr));
+        }
+   
+}
+class Triangle extends Shape{
+    int ba;
+    int h;
+    Triangle(int ba,int h){
+        this.ba=ba;
+        this.h=h;
+    }
+    void calculateArea(){
+        System.out.println("Area of triangle is :"+(0.5bah));
+        }
+   
+}
+class Rectangle extends Shape{
+    int l , b;
+    Rectangle(int l,int b){
+        this.l=l;
+        this.b=b;
+    }
+    void calculateArea(){
+        System.out.println("Area of rectangle is :"+(l*b));
+        }
+   
+}
+class Main{
+    public static void main (String[] args) {
+    Scanner sc = new Scanner(System.in);
+    System.out.println("Enter Radius : ");
+    int r = sc.nextInt();
+    System.out.println("Enter Length : ");
+    int l = sc.nextInt();
+    System.out.println("Enter Breadth : ");
+    int b = sc.nextInt();
+    System.out.println("Enter Height : ");
+    int h = sc.nextInt();
+    System.out.println("Enter Base : ");
+    int ba = sc.nextInt();
+   
+    Shape sh = new Shape();
+    sh.calculateArea();
+   
+    Shape C = new Circle(r);
+    C.calculateArea();
+   
+    Shape T = new Triangle(ba,h);
+    T.calculateArea();
+   
+    Shape R = new Rectangle(l,b);
+    R.calculateArea();
+    }
+}
