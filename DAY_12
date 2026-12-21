@@ -1,0 +1,150 @@
+1)ARRATLIST
+import java.util.*;
+class Main 
+{
+    public static void main(String[] args){
+    ArrayList obj=new ArrayList();
+    obj.add(10);
+    obj.add(20);
+    obj.add(3.5);
+    obj.add('a');
+    obj.add("hello");
+    System.out.print(obj);
+    }
+}
+
+2) 
+import java.util.*;
+class Main 
+{
+    public static void main(String[] args){
+    ArrayList obj=new ArrayList();
+    Scanner sc=new Scanner (System.in);
+    int i,n;
+    n=sc.nextInt();
+    for(i=0;i<n;i++)
+    obj.add(sc.nextInt());
+    
+    System.out.print(obj);
+    }
+}
+
+3)
+import java.util.*;
+class Main 
+{
+    public static void main(String[] args){
+    ArrayList  obj=new ArrayList();
+    Scanner sc=new Scanner(System.in);
+    int i,n;
+    n=sc.nextInt();
+    for(i=0;i<n;i++)
+    obj.add(sc.nextInt());
+    obj.add(1,6);
+    System.out.println(obj);
+    System.out.println(obj.get(2));
+    obj.set(1,100);
+    
+    }
+}
+
+4)
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        ArrayList obj=new ArrayList();
+        Scanner sc=new Scanner(System.in);
+        int i,n;
+        n=sc.nextInt();
+        for(i=0;i<n;i++)
+        obj.add(sc.nextInt());
+        System.out.println(obj);
+        obj.add(1,50);
+        System.out.println(obj);
+        System.out.println(obj.get(3));
+        obj.set(1,30);
+        System.out.println(obj);
+        obj.remove(4);
+        System.out.println(obj);
+        obj.remove(Integer.valueOf(2));
+        System.out.println(obj);
+        System.out.println(obj.size());
+        System.out.println(obj.contains(2));
+        //obj.clear();
+        System.out.println(obj);
+        System.out.println(obj.isEmpty());
+        System.out.println(obj.indexOf(1));
+        System.out.println(obj.lastIndexOf(1));
+        
+    }    
+}
+
+5)
+
+import java.util.*;
+
+class Main {
+    public static void main(String[] args) {
+
+        LinkedList<Integer> obj = new LinkedList<>();
+
+        obj.add(10);
+        obj.add(20);
+        System.out.println(obj);
+
+        obj.addFirst(5);
+        System.out.println(obj);
+
+        obj.addLast(30);
+        System.out.println(obj);
+
+        System.out.println(obj.get(1));
+        System.out.println(obj.getFirst());
+        System.out.println(obj.getLast());
+
+        obj.set(1, 100);
+        System.out.println(obj);
+
+        obj.remove(2);
+        System.out.println(obj);
+
+        obj.removeFirst();
+        System.out.println(obj);
+
+        obj.removeLast();
+        System.out.println(obj);
+
+        System.out.println(obj.contains(100));
+        System.out.println(obj.size());
+
+        obj.clear();
+        System.out.println(obj);
+
+        System.out.println(obj.isEmpty());
+    }
+}
+
+6)  
+import java.util.*;
+ class Student {
+    public static void main(String[] args) {
+        ArrayList<Integer> m = new ArrayList();
+        Scanner sc=new Scanner(System.in);
+        int i;
+        int n=sc.nextInt();
+        int avg,total=0;
+        for(i=0;i<n;i++){
+           m.add(sc.nextInt());
+        }   
+        for(int j=0;j<n;j++){
+           total+=m.get(j);
+        }   
+        avg=total/n;
+        System.out.println("Total mark:"+total);
+        System.out.println("Average:"+avg);
+
+    }
+}
+
+7)  
+
