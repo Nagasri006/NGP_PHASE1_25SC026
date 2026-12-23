@@ -150,5 +150,170 @@ class Main{
    }
 }
 
-5)
+1) PRIORITY QUEUE
+import java.util.*;
+
+class Main {
+    public static void main(String[] args) {
+
+        PriorityQueue<Integer> pq = new PriorityQueue<>();
+
+        pq.add(30);
+        pq.offer(10);
+        pq.add(20);
+
+        System.out.println("Queue: " + pq);
+        System.out.println("Peek: " + pq.peek());
+        System.out.println("Poll: " + pq.poll());
+
+        pq.remove(20);
+        System.out.println("Contains 30: " + pq.contains(30));
+        System.out.println("Size: " + pq.size());
+        System.out.println("Empty: " + pq.isEmpty());
+
+        pq.add(40);
+        System.out.println("Queue: " + pq);
+
+        System.out.println("Iterator:");
+        Iterator<Integer> it = pq.iterator();
+        while (it.hasNext()) {
+            System.out.println(it.next());
+        }
+
+        System.out.println("Array: " + Arrays.toString(pq.toArray()));
+
+        pq.clear();
+        System.out.println("After clear: " + pq);
+    }
+}
+
+2)ARRAY DEQUEUE
+import java.util.*;
+
+class Main {
+    public static void main(String[] args) {
+
+        ArrayDeque<Integer> dq = new ArrayDeque<>();
+
+        dq.add(10);
+        dq.offer(20);
+        dq.addFirst(5);
+        dq.addLast(30);
+
+        System.out.println("Deque: " + dq);
+        System.out.println("Peek: " + dq.peek());
+        System.out.println("First: " + dq.peekFirst());
+        System.out.println("Last: " + dq.peekLast());
+
+        dq.offerFirst(1);
+        dq.offerLast(40);
+
+        System.out.println("Deque: " + dq);
+
+        dq.removeFirst();
+        dq.removeLast();
+        dq.poll();
+
+        System.out.println("After removal: " + dq);
+        System.out.println("Contains 20: " + dq.contains(20));
+        System.out.println("Size: " + dq.size());
+        System.out.println("Empty: " + dq.isEmpty());
+
+        dq.push(100);
+        System.out.println("Push: " + dq);
+
+        System.out.println("Pop: " + dq.pop());
+
+        System.out.println("Forward Iterator:");
+        Iterator<Integer> it = dq.iterator();
+        while (it.hasNext()) {
+            System.out.println(it.next());
+        }
+
+        System.out.println("Reverse Iterator:");
+        Iterator<Integer> rit = dq.descendingIterator();
+        while (rit.hasNext()) {
+            System.out.println(rit.next());
+        }
+
+        System.out.println("Array: " + Arrays.toString(dq.toArray()));
+
+        dq.clear();
+        System.out.println("After clear: " + dq);
+    }
+}
+
+3)VECTOR
+import java.util.*;
+
+class Main {
+    public static void main(String[] args) {
+
+        Vector<Integer> v = new Vector<>();
+
+        v.add(10);
+        v.add(20);
+        v.add(30);
+        v.addElement(40);
+
+        v.add(1, 15);
+        v.insertElementAt(5, 0);
+
+        System.out.println("Vector: " + v);
+        System.out.println("Get: " + v.get(0));
+        System.out.println("Element At: " + v.elementAt(1));
+        System.out.println("First: " + v.firstElement());
+        System.out.println("Last: " + v.lastElement());
+
+        v.set(1, 50);
+        v.setElementAt(60, 2);
+
+        System.out.println("Updated: " + v);
+
+        v.remove(0);
+        v.removeElement(30);
+        v.removeElementAt(0);
+
+        System.out.println("After removal: " + v);
+
+        System.out.println("Contains: " + v.contains(40));
+        System.out.println("Index: " + v.indexOf(40));
+        System.out.println("Last Index: " + v.lastIndexOf(40));
+        System.out.println("Size: " + v.size());
+        System.out.println("Capacity: " + v.capacity());
+        System.out.println("Empty: " + v.isEmpty());
+
+        v.ensureCapacity(20);
+        System.out.println("Capacity: " + v.capacity());
+
+        v.trimToSize();
+        System.out.println("Capacity: " + v.capacity());
+
+        v.setSize(5);
+        System.out.println("Set Size: " + v);
+
+        System.out.println("Enumeration:");
+        Enumeration<Integer> e = v.elements();
+        while (e.hasMoreElements()) {
+            System.out.println(e.nextElement());
+        }
+
+        System.out.println("Iterator:");
+        Iterator<Integer> it = v.iterator();
+        while (it.hasNext()) {
+            System.out.println(it.next());
+        }
+
+        System.out.println("Array: " + Arrays.toString(v.toArray()));
+
+        Vector<Integer> copy = (Vector<Integer>) v.clone();
+        System.out.println("Clone: " + copy);
+
+        v.clear();
+        System.out.println("After clear: " + v);
+
+        v.removeAllElements();
+        System.out.println("After removeAllElements: " + v);
+    }
+}
 
